@@ -1,0 +1,8 @@
+Docker Commands:-
+
+1. docker images -- to view all docker image list
+2. docker ps -a -- to view all containers
+3. docker rm CONTAINER-NAME OR ID --  to delete container
+4. docker rmi IMAGENAME --  to delete docker image (do delete image we have to delete its container first)
+5. docker pull IMAGE-NAME -- to pull an image
+6. docker run IMAGE-NAME -- to create container from docker image
